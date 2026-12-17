@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router'
 import s from './per-product.module.scss'
 import { Paths } from '../../routes/paths'
 import CustomBtn from '../UI/CustomBtn'
-import { basketIcon, productImg, starIcon } from '../../utils'
+import { basketIcon, starIcon } from '../../utils'
 import { useGetProductById } from '../../services/products'
 import PerProductSkeleton from './PerProductSkeleton'
 import cartStore from '../../store/cartStore'
@@ -11,7 +11,7 @@ import { Bounce, toast } from 'react-toastify';
 const PerProduct = () => {
   const { id } = useParams();
   const { data } = useGetProductById(id)
-  const { cart, addToCart } = cartStore();
+  const { addToCart } = cartStore();
   const addToCartHandel = () => {
     if (data) {
       addToCart(data)

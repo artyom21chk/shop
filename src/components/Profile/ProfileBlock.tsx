@@ -1,6 +1,6 @@
 import { useState, type ChangeEvent } from "react";
 import { useForm, type SubmitHandler } from "react-hook-form";
-import { Link, useNavigate } from "react-router";
+import { Link } from "react-router";
 import { Paths } from "../../routes/paths";
 import { errorMess } from "../../utils/errorMess";
 import CustomInput from "../UI/CustomInput";
@@ -12,7 +12,6 @@ import { useCurrentUser, useProfileAvatarMutation, useProfileInfoMutation } from
 
 const ProfileBlock = () => {
   const { user } = userStore();
-  const navigate = useNavigate();
   const [errorInfo, setErrorInfo] = useState("");
   const [image, setImage] = useState("");
   const {

@@ -1,5 +1,5 @@
 import type { FC } from 'react'
-import { closeIcon, productImg } from '../../utils'
+import { closeIcon } from '../../utils'
 import s from './cart.module.scss'
 import type { ICartProduct, IProduct } from '../../types'
 import cartStore from '../../store/cartStore'

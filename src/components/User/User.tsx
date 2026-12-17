@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router'
 import { Paths } from '../../routes/paths'
-import { cartIcon, logoutIcon, menuIcon, productImg, userIcon, userPhoto } from '../../utils'
+import { cartIcon, logoutIcon, menuIcon, userIcon, userPhoto } from '../../utils'
 import s from './user.module.scss'
 import CustomBtn from '../UI/CustomBtn'
 import userStore from '../../store/userStore'
