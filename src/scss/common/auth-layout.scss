@@ -1,0 +1,125 @@
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    min-height: 100dvh;
+
+    &__logo {
+        border-right: 1px solid #d4d6e0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__img {
+        max-width: 100%;
+        max-height: 100dvh;
+    }
+
+    &__form {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px;
+    }
+}
+
+// .wrapper__logo {}
+
+.enter {
+    max-width: 325px;
+    width: 100%;
+
+    &__label {
+        display: flex !important;
+    }
+
+    &__img {
+        border: 1px solid #eee;
+        border-radius: 10px;
+        max-width: 288px;
+        width: 100%;
+        box-shadow: 15px 20px 45px 0 rgba(233, 233, 233, 0.25);
+        background: #fff;
+    }
+
+    &__file {
+        display: none;
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: 36px;
+    }
+
+    &__item {
+        margin-top: 30px;
+
+        label {
+            display: grid;
+            gap: 6px;
+            position: relative;
+        }
+    }
+
+    &__text {
+        color: #9796a1;
+    }
+
+    &__input {
+        box-shadow: 15px 20px 45px 0 rgba(233, 233, 233, 0.25);
+        background: #fff;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        padding: 22px 20px;
+
+        &::placeholder {
+            color: #9796a1;
+        }
+    }
+
+    &__error {
+        color: red;
+        font-size: 12px;
+        margin-top: 6px;
+    }
+
+    .enter &__btn {
+        font-weight: 600;
+        font-size: 15px;
+        text-align: center;
+        text-transform: uppercase;
+        box-shadow: 0 10px 40px 0 rgba(122, 129, 190, 0.16);
+        padding: 20px;
+        margin: 25px auto 0;
+        display: block;
+
+        &:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+    }
+
+    &__info {
+        font-weight: 600;
+        font-size: 14px;
+        text-align: center;
+        color: #5b5b5e;
+        margin-top: 30px;
+    }
+
+    &__link {
+        color: #fe724c;
+    }
+
+    &__eye {
+        height: 45px;
+        position: absolute;
+        bottom: 12px;
+        right: 5px;
+        opacity: 0.2;
+    }
+
+    &__desc {
+        margin-top: 20px;
+    }
+}

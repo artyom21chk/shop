@@ -1,0 +1,102 @@
+.products {
+
+    &__filter {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: 36px;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px 45px;
+        margin-top: 30px;
+    }
+
+    &__item {
+        border-radius: 18px;
+        box-shadow: 18px 18px 36px 0 rgba(211, 209, 216, 0.25);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__img {
+        width: 100%;
+        height: 165px;
+        object-fit: cover;
+        border-radius: 18px;
+    }
+
+    // .products__price span {}
+    &__price {
+        position: absolute;
+        top: 12px;
+        left: 13px;
+        border-radius: 121px;
+        background: #fff;
+        box-shadow: 0 7px 28px 0 rgba(254, 114, 76, 0.2);
+        padding: 5px 12px 2px 18px;
+        font-size: 20px;
+        color: #111719;
+
+        span {
+            color: #fe724c;
+        }
+    }
+
+    &__btn {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 34px;
+        height: 34px;
+        background: #fe724c;
+        box-shadow: 0 9px 18px 0 rgba(254, 114, 76, 0.4);
+        border-radius: 50%;
+    }
+
+    &__rating {
+        box-shadow: 0 6px 24px 0 rgba(254, 114, 76, 0.2);
+        background: #fff;
+        border-radius: 136px;
+        font-weight: 600;
+        font-size: 12px;
+        width: max-content;
+        padding: 6px 9px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: -14px;
+        margin-left: 13px;
+    }
+
+    &__name {
+        font-weight: 600;
+        font-size: 18px;
+        padding: 5px 13px 3px 13px;
+        @extend .text-limit;
+    }
+
+    &__desc {
+        font-size: 14px;
+        color: #5b5b5e;
+        padding: 0 13px 0px 13px;
+        margin-bottom: 15px;
+        @extend .text-limit;
+        -webkit-line-clamp: 2 !important;
+    }
+}
+
+.text-limit {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+}

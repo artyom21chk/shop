@@ -1,0 +1,14 @@
+.pagination {
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+    
+    a {
+        padding: 0 10px;
+        cursor: pointer;
+    }
+    
+    .active {
+        color: red;
+    }
+}

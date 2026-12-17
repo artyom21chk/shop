@@ -1,0 +1,54 @@
+.user {
+    max-width: 240px;
+    width: 100%;
+    border-right: 1px solid #d4d6e0;
+    height: 100dvh;
+    overflow: auto;
+    padding: 30px 25px 53px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 46px;
+    position: sticky;
+    top: 0;
+
+    &__img {
+        width: 90px;
+        height: 90px;
+        object-fit: cover;
+        border-radius: 50%;
+        box-shadow: 0 8px 40px 0 rgba(255, 197, 41, 0.25);
+    }
+
+    &__name {
+        font-size: 20px;
+        margin-top: 21px;
+    }
+
+    &__email {
+        font-size: 14px;
+        color: #9ea1b1;
+    }
+
+    &__menu {
+        display: grid;
+        gap: 35px;
+    }
+
+    &__link {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+
+        span {
+            border-radius: 100%;
+            background: #fe724c;
+            width: 20px;
+            height: 20px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+}

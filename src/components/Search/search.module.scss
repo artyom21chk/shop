@@ -1,0 +1,25 @@
+.search {
+    display: flex;
+    align-items: center;
+    border: 1px solid #efefef;
+    border-radius: 10px;
+    background: #fcfcfd;
+    padding: 16px 40px 16px 18px;
+    gap: 12px;
+    margin-left: auto;
+    position: relative;
+    
+    &__clear {
+        width: 25px;
+        position: absolute;
+        right: 7px;
+    }
+    
+    &__input {
+        min-width: 182px;
+        font-size: 14px;
+        &::placeholder {
+            color: #9aa0b4;            
+        }
+    }
+}
