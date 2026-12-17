@@ -47,7 +47,7 @@ const ProfileBlock = () => {
             avatar: formAvatar
         })
       }
-      await useCurrentUser.refetch()
+      await currentUser.refetch()
       console.log("Изменение прошло успешно!");
       setErrorInfo("");
     //   navigate(Paths.login);
